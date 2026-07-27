@@ -304,29 +304,45 @@ overflow: hidden;
   font-size: 40px;
   cursor: pointer;
 }
-@media (max-width: 768px){
+@media (max-width:768px){
 
     .wrapper{
         display:block;
         height:auto;
     }
 
-    .sidebar,
-    .resume,
-    .cases{
-        width:100%;
+    /* 技能改兩欄 */
+    .skills{
+        grid-template-columns:repeat(2,1fr);
     }
 
-    .sidebar{
-        padding:25px;
+    /* 案例改一欄 */
+    .cards{
+
+        display:flex;
+
+        overflow-x:auto;
+
+        gap:16px;
+
+        scroll-snap-type:x mandatory;
+
+        padding-bottom:10px;
+
     }
 
-    .resume{
-        padding:25px;
+    .card{
+
+        flex:0 0 85%;
+
+        scroll-snap-align:start;
+
     }
 
-    .cases{
-        padding:25px;
+
+    /* 照片改兩欄 */
+    .photos{
+        grid-template-columns:repeat(2,1fr);
     }
 
 }
